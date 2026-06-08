@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>CyberShield Password Analyzer</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<main class="container" aria-live="polite">
+		<header>
+			<h1>CyberShield</h1>
+			<p class="tagline">Password Strength Analyzer &amp; Generator</p>
+		</header>
+
+		<section class="card">
+			<div class="input-row">
+				<input id="password" type="password" placeholder="Enter password" aria-label="Password input">
+				<button id="toggleVisibility" class="btn small" aria-pressed="false">Show</button>
+				<button id="generate" class="btn small secondary">Generate</button>
+			</div>
+
+			<div class="controls">
+				<button id="copyBtn" class="btn">Copy</button>
+				<label class="option"><input id="useSymbols" type="checkbox" checked> Include symbols</label>
+				<label class="option"><input id="useNumbers" type="checkbox" checked> Include numbers</label>
+			</div>
+
+			<div class="meter" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Password strength">
+				<div id="meterBar" class="meter-bar" style="width:0%"></div>
+			</div>
+
+			<div class="result">
+				<h2 id="result">Strength: —</h2>
+				<p id="entropy" class="muted"></p>
+				<ul id="tips" class="tips"></ul>
+			</div>
+		</section>
+
+		<footer>
+			<p class="small">No data leaves your browser. For best security, use a password manager.</p>
+		</footer>
+
+		<script src="script.js"></script>
+	</main>
+</body>
+</html>
